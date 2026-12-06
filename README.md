@@ -6,8 +6,8 @@
 
 ## Ссылки
 
-- **Игра (APK)** — репозиторий и релизы: [rytmix-android](https://github.com/Karishka-sr/rytmix-android)
-- Скачать последний APK: [релизы игры](https://github.com/Karishka-sr/rytmix-android/releases)
+- **Игра (APK)** — репозиторий и релизы: [Rytmix](https://github.com/Karishka-sr/Rytmix)
+- Скачать последний APK: [релизы игры](https://github.com/Karishka-sr/Rytmix/releases)
 
 ## Локальный запуск
 
